@@ -1,16 +1,29 @@
-## Hi there 👋
+Hej, jeg hedder Yasin
 
-<!--
-**Yayaedu/Yayaedu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jeg er 21 år, studerende fra Slagelse, og læser Datamatiker på UCL i Odense.
+Jeg har en stor interesse for kreativitet, nye koncepter og idéudvikling, og jeg motiveres af at omsætte idéer til konkrete tekniske løsninger.
 
-Here are some ideas to get you started:
+Om mig
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Datamatikerstuderende på UCL
+
+Bosat i Slagelse og studerer i Odense
+
+Nysgerrig og idérig med fokus på udvikling og læring
+
+Kompetencer (under udvikling)
+
+Programmering og grundlæggende softwareudvikling
+
+Objektorienteret programmering
+
+Systemforståelse og struktur
+
+Projektarbejde og samarbejde
+
+Aktuelt fokus
+
+Udvikling af tekniske færdigheder
+
+Arbejde med studieprojekter
+
